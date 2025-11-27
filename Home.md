@@ -10,6 +10,7 @@
 * [Proposal (Wiki)](./Proposal)
 * [Project Updates (Wiki)](./Project-Updates)
 * [Working Agreements (Wiki)](./Working-Agreements)
+* [README (Wiki)](./README)
 
 ### Design (jump to sections)
 
