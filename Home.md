@@ -16,7 +16,7 @@ This section provides links to all project-related documentation, including wiki
 
 ### In-Repo Drafts (Reviewed via PRs)
 
-* [Design: User Stories & Acceptance](Project%20Docs/Wiki/Design/user-stories.md)
+* [Design: User Stories & Acceptance](./Design#user-stories)
 * [Design: Architecture & Components](Project%20Docs/Wiki/Design/Architecture.md)
 * [Design: Data & Content](Project%20Docs/Wiki/Design/data-content.md)
 * [Design: Risks & Constraints](Project%20Docs/Wiki/Design/risks-constraints.md)
