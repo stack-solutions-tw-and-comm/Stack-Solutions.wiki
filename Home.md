@@ -7,7 +7,7 @@
 ## Project Documentation
 
 * [Wiki Home](../../wiki)
-* [Design (Wiki)](../../wiki/Design)
+* [Design (Wiki)](./Design)
 * [Proposal (Wiki)](../../wiki/Proposal)
 
 ### Design (jump to sections)
