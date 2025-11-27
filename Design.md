@@ -58,7 +58,7 @@ It covers potential challenges that could affect development and delivery of the
 - [ ] Set up AI Chatbot (Aaden, Oct 20)
 - [ ] Personalized News Feed (Pranav, Oct 20) 
 
-# User stories
+# User Stories
 
 ## Content
 - **As a busy minimum wage worker**, I want shortcuts for recent transactions so that I can quickly
