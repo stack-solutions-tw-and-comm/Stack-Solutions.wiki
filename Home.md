@@ -6,10 +6,6 @@
 
 ## Project Documentation
 
-This section provides links to all project-related documentation, including wiki pages and in-repository drafts.
-
-### Wiki
-
 * [Wiki Home](Project%20Docs/Wiki/Home)
 * [Design (Wiki)](Project%20Docs/Wiki/Design)
 * [Proposal (Wiki)](Project%20Docs/Wiki/Proposal)
