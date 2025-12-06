@@ -1,27 +1,27 @@
 # channels
 
-formal: microsoft teams YORK-lab1, G-8
+Formal: Microsoft Teams YORK-lab1, G-8
 
-informal: imessage group chat
+Informal: iMessage group chat
 
-# response times
+# Response Times
 
-by the end of the day unless otherwise specified
+By the end of the day, unless otherwise specified
 
-# meeting etiquette
+# Meeting Etiquette
 
-- punctually on time
+- Punctually on time
 
-- engaged in team discussions
+- Engaged in team discussions
 
 # PR tone
 
-- concise and productive feedback
+- Concise and productive feedback
 
-- timely responses
+- Timely responses
 
-# Summary of discussion
+# Summary of Discussion
 
-- colour scheme: minimalist and green palatte
-- reduce clunkiness of visuals
-- add previews to site actions
+- Colour scheme: minimalist and green palatte
+- Reduce clunkiness of visuals
+- Add previews to site actions
